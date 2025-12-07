@@ -1,0 +1,7 @@
+streamlit>=1.25.0
+crewai>=0.76
+crewai-tools>=0.13
+python-dotenv>=1.0
+yt_dlp>=2023.21
+youtube-transcript-api>=0.6.0
+
